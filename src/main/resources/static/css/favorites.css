@@ -1,0 +1,108 @@
+.favorites-container {
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.favorite-item {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+    padding: 15px;
+    width: 220px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s ease;
+}
+
+.favorite-item:hover {
+    transform: translateY(-3px);
+}
+
+.favorite-item img {
+    border-radius: 6px;
+    width: 160px;
+    height: auto;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.favorite-title {
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.movie-info {
+    background-color: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    width: 100%;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-info:hover {
+    transform: scale(1.05);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.movie-info div {
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.movie-info strong {
+    color: #222;
+}
+
+.rating-badge {
+    display: inline-flex;
+    align-items: center;
+    font-weight: bold;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+}
+
+.rating-high {
+    background-color: #28a745; /* Green */
+}
+
+.rating-medium {
+    background-color: #ff9800; /* Orange */
+}
+
+.rating-low {
+    background-color: #dc3545; /* Red */
+}
+
+.heart-icon {
+    margin-left: 6px;
+    font-size: 1rem;
+    color: red;
+    display: inline-block;
+    animation: pulse 1s infinite;
+    transform-origin: center;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.no-favorites-message {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #888;
+    margin-top: 40px;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="${movie.title}">Movie Details</title>
+    <link rel="stylesheet" th:href="@{/css/global.css}">
+    <link rel="stylesheet" th:href="@{/css/detail.css}">
+</head>
+<body>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/favorites">Favorites</a>
+</nav>
+
+<div class="container" th:if="${movie != null}">
+    <img class="poster"
+         th:if="${movie.posterPath != null}"
+         th:src="'https://image.tmdb.org/t/p/w300' + ${movie.posterPath}"
+         alt="Poster of [[${movie.title}]]" />
+    <div class="details">
+        <h1 th:text="${movie.title}">Movie Title</h1>
+        <p th:text="${movie.description}">Movie overview here...</p>
+        <p><strong>Release Date:</strong> <span th:text="${movie.releaseDate}">N/A</span></p>
+        <p><strong>Rating:</strong> <span th:text="${movie.rating}">N/A</span></p>
+
+        <div class="button-group">
+            <form th:if="${isFavorite}" th:action="@{'/favorites/remove/' + ${movie.id}}" method="post">
+                <button type="submit">Remove from Favorites</button>
+            </form>
+
+            <form th:unless="${isFavorite}" th:action="@{'/favorites/add/' + ${movie.id}}" method="post">
+                <button type="submit">Add to Favorites</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<a class="back-link" href="/">← Back to Home</a>
+<footer>
+    <p>© 2025 Movie App. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

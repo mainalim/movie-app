@@ -1,0 +1,79 @@
+/* src/main/resources/static/css/detail.css */
+
+body {
+    background-color: #fafafa;
+    padding: 20px;
+    color: #222;
+}
+
+nav {
+    background-color: #007bff;
+    padding: 12px 20px;
+    display: flex;
+    gap: 20px;
+    border-radius: 0 0 8px 8px;
+    margin-bottom: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 700px;
+    background: white;
+    margin: 0 auto;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.poster {
+    flex-shrink: 0;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.details p {
+    margin: 10px 0;
+    font-size: 1.1rem;
+    line-height: 1.4;
+}
+
+.button-group {
+    margin-top: 20px;
+}
+
+button {
+    background-color: #007bff;
+    border: none;
+    padding: 10px 18px;
+    font-size: 1rem;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 600;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.back-link {
+    display: block;
+    margin: 30px auto 0;
+    max-width: 700px;
+    text-align: center;
+}
